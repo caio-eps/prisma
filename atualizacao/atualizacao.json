@@ -1,11 +1,11 @@
 {
  "dados": {
-  "versao": "1.0.1",
-  "zip": "Prisma-1.0.1.zip",
-  "sha256": "66d67da1a542cc5535447d783e2ca217cedf039c089290c68d943ae4fddc4aee",
-  "tamanho": 1615553,
-  "notas": "O Prisma agora se atualiza sozinho: quando tiver versão nova, aparece um aviso no canto e é só clicar em Atualizar\nConfigurações > Sobre ganhou o botão Procurar atualização",
-  "publicado_em": "2026-11-26T15:24:40+00:00"
+  "versao": "1.0.2",
+  "zip": "Prisma-1.0.2.zip",
+  "sha256": "f81aaa6aa4ed6e52369c865f5df09fd589b10bc21129ffd2eef20a9e6b958e3a",
+  "tamanho": 1616372,
+  "notas": "Cortes: corrigido o erro que travava a transcrição nos 34%\nNa primeira vez, a tela avisa que está baixando o modelo de transcrição (1,6 GB)",
+  "publicado_em": "2026-12-04T18:30:29+00:00"
  },
- "assinatura": "u30CNFUZpqKC3gR+cpIkTYgR4XipDVU9Cyd10ys9H+QR9tlIy4e5NBjHMJp1vL24JhxW+efKgrhAioozXpchDQ=="
+ "assinatura": "BH+VQCRq/EYi98mwKUTta9R9yHHaZb2+tHAPmCWHCSsroyvQxFPpWAEOBI8lv/0ePUstIUWfBWzADYyM5HbMAA=="
 }
